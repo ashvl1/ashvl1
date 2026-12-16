@@ -1,4 +1,4 @@
-Hi there, I'm Ashrul 👋
+Hi there, I'm Ashrul 
 ====================
 Software Engineer from Johor, Malaysia, who likes to build things end to end.
 --------------------------------
