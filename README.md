@@ -27,6 +27,22 @@ Before that I did a System Engineer internship, configuring servers and networks
 
 Malay (native) · English (professional working proficiency)
 
-### 📫 Get in touch
+---
 
-<a href="mailto:ashrul1805@gmail.com"><img src="https://img.shields.io/badge/Email-ashrul1805%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+<h3 align="center">📫 Let's build something together</h3>
+
+<p align="center">
+  Open to new opportunities, collaborations and a good chat about Web3 or web dev.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ashrul-ammin-a19a892b2/"><img src="https://img.shields.io/badge/LinkedIn-Ashrul_Ammin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ashrul1805@gmail.com"><img src="https://img.shields.io/badge/Gmail-ashrul1805@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Johor,_Malaysia-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
+
+<p align="center">
+  <a href="https://hypernyan.com/"><img src="https://img.shields.io/badge/Hyper_NYAN-live-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Hyper NYAN" /></a>
+  <a href="https://motionstrongstudio.com/"><img src="https://img.shields.io/badge/Motion_Strong_Studio-live-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Motion Strong Studio" /></a>
+  <a href="https://halal-map.net/"><img src="https://img.shields.io/badge/Halal_Map-live-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Halal Map" /></a>
+</p>
