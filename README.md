@@ -32,7 +32,7 @@ Malay (native) · English (professional working proficiency)
 <h3 align="center">📫 Let's build something together</h3>
 
 <p align="center">
-  Open to new opportunities, collaborations and a good chat about Web3 or web dev.
+  Open to new opportunities and collaborations.
 </p>
 
 <p align="center">
